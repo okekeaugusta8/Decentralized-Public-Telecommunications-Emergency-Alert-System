@@ -5,6 +5,11 @@ authors = []
 telemetry = true
 cache_dir = './.cache'
 requirements = []
+[contracts.cell-tower-monitoring]
+path = 'contracts/cell-tower-monitoring.clar'
+clarity_version = 2
+epoch = 2.5
+
 [contracts.emergency-broadcast]
 path = 'contracts/emergency-broadcast.clar'
 clarity_version = 2
